@@ -1,0 +1,54 @@
+# ============================================
+# Node.js & Dependencies
+# ============================================
+node_modules/              # Hide all installed npm packages (large folder, not needed in repo)
+package-lock.json          # Lock file for npm dependencies
+
+# ============================================
+# Environment & Configuration
+# ============================================
+.env                       # Hide secret variables (JWT_SECRET, DB_PASSWORD, API_KEYS)
+.env.local                 # Hide local environment overrides
+.env.*.local               # Hide environment-specific local files
+
+# ============================================
+# Database Files
+# ============================================
+database.sqlite            # Hide SQLite database file (contains actual user data)
+database.sqlite-shm        # SQLite shared memory file
+database.sqlite-wal        # SQLite write-ahead log
+*.db                       # Hide any database files
+
+# ============================================
+# Logs & Debugging
+# ============================================
+*.log                      # Hide all log files
+npm-debug.log*             # Hide npm debug logs
+yarn-debug.log*            # Hide yarn debug logs
+yarn-error.log*            # Hide yarn error logs
+lerna-debug.log            # Hide lerna logs
+
+# ============================================
+# OS & IDE Files
+# ============================================
+.DS_Store                  # Hide macOS system files
+Thumbs.db                  # Hide Windows thumbnail cache
+.vscode/                   # Hide VS Code settings
+.idea/                     # Hide IntelliJ IDE files
+*.swp                      # Hide vim swap files
+*.swo                      # Hide vim backup files
+*~                         # Hide editor backup files
+
+# ============================================
+# Build & Dist
+# ============================================
+dist/                      # Hide compiled/built files
+build/                     # Hide build output
+*.tgz                      # Hide package archives
+
+# ============================================
+# Temporary Files
+# ============================================
+temp/                      # Hide temporary files
+tmp/                       # Hide temporary files
+*.tmp                      # Hide temporary files
